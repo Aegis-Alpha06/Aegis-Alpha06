@@ -6,6 +6,15 @@ I'm an independent cybersecurity researcher and AI security developer interested
 
 My work combines practical security engineering, Python development, AI security research, and hands-on laboratory experimentation.
 
+## 🎓 Professional Certifications
+
+**EC-Council Certified SOC Analyst (CSA v2)**
+
+Issued: December 2026
+
+<img src="./CSA-badge.png" alt="EC-Council Certified SOC Analyst" width="120"> &nbsp; v2
+
+
 ## 🔐 Areas of Focus
 
 - **AI Security:** Prompt injection, RAG integrity, agent security, and trust boundaries
